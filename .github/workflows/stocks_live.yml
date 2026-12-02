@@ -4,7 +4,7 @@
 name: stocks-live
 on:
   schedule:
-    - cron: "*/15 13-21 * * 1-5"
+    - cron: "7,22,37,52 13-21 * * 1-5"
   workflow_dispatch: {}
 permissions:
   contents: write
